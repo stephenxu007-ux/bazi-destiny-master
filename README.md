@@ -1,3 +1,4 @@
+[English README](README.en.md) | 中文说明见下文
 Bazi Destiny Master
 八字命理分析 skill，核心目标是把传统子平八字断法整理成可审计、可复用、可持续校验的 AI 工作流。
 
