@@ -57,3 +57,11 @@ bazi-destiny-master/SKILL.md
 因本人能力有限，目前身边朋友验证大约只有 7 成左右准确率。如果哪位朋友能更好地优化本项目，欢迎联系：xuyy616@gmail.com。
 
 本项目不涉及商业，任何人都可以随意调用。引用或二次使用时，请附加本项目地址即可。
+
+开发与测试
+排盘脚本依赖 lunar-python，安装与测试：
+```bash
+pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 scripts/bazi_calculator.py --year 1990 --month 5 --day 20 --hour 14 --minute 30 --gender 男 --city 北京
+```

@@ -47,3 +47,13 @@ bazi-destiny-master/
 This project is an engineering-style organization of traditional metaphysical knowledge and an AI-workflow experiment. It is not medical, legal, financial, or other real-world decision advice. Anyone may use it freely; please link back to this repository when citing or reusing it.
 
 For the full Chinese documentation, see [README.md](README.md).
+
+## Development
+
+The chart calculator depends on `lunar-python`:
+
+```bash
+pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 scripts/bazi_calculator.py --year 1990 --month 5 --day 20 --hour 14 --minute 30 --gender 男 --city 北京
+```
